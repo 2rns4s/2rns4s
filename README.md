@@ -21,19 +21,6 @@ Here are some ideas to get you started:
 ### 💻 Tech Stack
 
 <p align="center">
-  <!-- Java -->
-  <a href="https://www.java.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  </a>
-  <!-- Spring Boot -->
-  <a href="https://spring.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot"/>
-  </a>
-  <!-- Hibernate -->
-  <a href="https://hibernate.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
-  </a>
-  <!-- Maven -->
-  <a href="https://maven.apache.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,mysql,postgresql,git,docker,postman,vscode,idea" />
+</p>
+
