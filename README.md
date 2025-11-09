@@ -1,26 +1,43 @@
 <h1 align="center">Hi , I'm Daniel <img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="35"></h1>
 
-<!--
-**azizovrafael/azizovrafael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <p align="center">
-  🎓 Software Engineering student</a> • 🌱 Currently learning Microservices with Spring Boot
+  🎓 Software Engineering Student | 💼 Backend Developer
 </p>
 
-### 💻 Tech Stack
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,mysql,postgresql,git,docker,postman,vscode,idea" />
+- 🔭 Currently working on **EscapeRoomAPI** - A complete RESTful API for escape room management
+- 🌱 Learning **Microservices Architecture** with Spring Boot & Docker
+- 💡 Passionate about **Clean Code**, **Design Patterns**, and **Best Practices**
+- 🎯 Focus on building scalable and maintainable backend systems
+
+## 💻 Tech Stack
+
+### Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate" />
 </p>
 
+**Core**: Java • Spring Boot • Spring Data JPA • Spring Security • Hibernate
+
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql" />
+</p>
+
+**SQL**: PostgreSQL • MySQL • PLpgSQL
+
+### DevOps & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,maven,postman,idea,vscode" />
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=2rns4s&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2rns4s&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
