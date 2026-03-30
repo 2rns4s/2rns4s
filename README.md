@@ -6,7 +6,6 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **EscapeRoomAPI** - A complete RESTful API for escape room management
 - 🌱 Learning **Microservices Architecture** with Spring Boot & Docker
 - 💡 Passionate about **Clean Code**, **Design Patterns**, and **Best Practices**
 - 🎯 Focus on building scalable and maintainable backend systems
