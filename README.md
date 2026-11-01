@@ -47,7 +47,7 @@ I believe the best way to master software engineering is by building real, non-t
 
 ### 🔨 Active Projects (In Continuous Development)
 
-#### 🏦 1. [Bank System — Core Banking Engine](https://github.com/2rns4s) `[Work in Progress 🚧]`
+#### 🏦 1. [Bank System — Core Banking Engine] `[Work in Progress 🚧]`
 > *A transactional banking engine focused on solving high-concurrency balance updates and transactional safety using Hexagonal Architecture.*
 
 - **Pessimistic Locking (`SELECT FOR UPDATE`)**: Implemented database row locking to guarantee atomic transfers and eliminate race conditions on simultaneous debits/credits.
@@ -72,7 +72,7 @@ I believe the best way to master software engineering is by building real, non-t
 
 ### 📚 Study Labs & Guided Explorations
 
-#### ☁️ 3. [Microservices Architecture Lab](https://github.com/2rns4s) `[Learning Lab 📖]`
+#### ☁️ 3. [Microservices Architecture Lab] `[Learning Lab 📖]`
 > *Hands-on exploration following specialized literature and reference architectures to understand distributed system building blocks.*
 
 - **Reactive Gateway**: Experimenting with **Spring Cloud Gateway** for dynamic route forwarding and downstream token propagation via `TokenRelay`.
